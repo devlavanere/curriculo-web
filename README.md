@@ -2,7 +2,7 @@
 
 Página web interativa com o currículo profissional de **Michel Lavanere Sampaio**, desenvolvida com **HTML5 semântico, CSS3 puro (sem frameworks) e JavaScript vanilla**, publicada via **GitHub Pages**.
 
-- **Currículo Online (GitHub Pages):** `https://devlavanere.github.io/curriculo-web/` 
+- **Currículo Online (GitHub Pages):** [devlavanere.github.io/curriculo-web](https://devlavanere.github.io/curriculo-web/) 
 - **Portfólio Pessoal:** [devlavanere.github.io/sobre-mim](https://devlavanere.github.io/sobre-mim/)
 - **Currículo Lattes:** [lattes.cnpq.br/2344083474390520](https://lattes.cnpq.br/2344083474390520)
 
